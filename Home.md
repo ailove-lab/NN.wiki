@@ -1,6 +1,7 @@
 Нейронные сети
 ==============
 
+
 Типы
 ----
 
@@ -11,6 +12,7 @@
 ### Рекурентные
 
 * [wiki](https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B5%D1%82%D1%8C)
+* https://github.com/kjw0612/awesome-rnn
 * http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 * http://pjreddie.com/darknet/rnns-in-darknet/
 
