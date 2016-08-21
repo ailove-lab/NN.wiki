@@ -3,6 +3,27 @@
 
 * https://github.com/josephmisiti/awesome-machine-learning
 
+Фремворки
+---------
+
+* BidMach
+* locks
+* affe
+* hainer
+* NTK
+* uda-convnet
+* uda-convnet2
+* eeplearning4j
+* aldi
+* eras
+* asagne
+* arvin
+* atConvNet
+* xnet
+* ensor Flow
+* heano
+* orch
+
 Типы
 ----
 
