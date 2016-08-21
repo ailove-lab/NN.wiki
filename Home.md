@@ -2,6 +2,7 @@
 ==============
 
 * https://github.com/josephmisiti/awesome-machine-learning
+* https://github.com/kjw0612/awesome-rnn 
 
 Фреймворки
 ----------
