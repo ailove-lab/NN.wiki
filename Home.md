@@ -1,6 +1,7 @@
 Нейронные сети
 ==============
 
+* https://github.com/josephmisiti/awesome-machine-learning
 
 Типы
 ----
