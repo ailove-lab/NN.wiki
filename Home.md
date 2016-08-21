@@ -39,4 +39,13 @@
 * http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 * http://pjreddie.com/darknet/rnns-in-darknet/
 
+Области
+-------
 
+### NLP
+
+_Natural Language Processing_
+
+* https://github.com/karpathy/char-rnn
+* https://github.com/jcjohnson/torch-rnn
+* https://github.com/larspars/word-rnn
