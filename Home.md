@@ -27,21 +27,26 @@
 * ensor Flow
 * heano
 * orch
-
+ 
 Типы
 ----
 
 ###  CNN / Сверточные
-
+ 
 * [wiki](https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D1%91%D1%80%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B5%D1%82%D1%8C)
 
 ### RNN / Рекурентные
+
+* GRU
+* LSTM
+* Bidirectional
 
 * [wiki](https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B5%D1%82%D1%8C)
 * https://github.com/kjw0612/awesome-rnn
 * https://github.com/larspars/word-rnn
 * http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 * http://pjreddie.com/darknet/rnns-in-darknet/
+* https://habrahabr.ru/company/dca/blog/274027/
 
 Области
 -------
