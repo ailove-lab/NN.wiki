@@ -10,24 +10,14 @@
 Фреймворки
 ----------
 
-* BidMach
-* locks
-* affe
-* hainer
-* NTK
-* uda-convnet
-* uda-convnet2
-* eeplearning4j
-* aldi
-* eras
-* asagne
-* arvin
-* atConvNet
-* xnet
-* ensor Flow
-* heano
-* orch
- 
+* Torch
+* TensorFlow
+* Theano + Keros
+
+comparations: 
+[1](https://github.com/zer0n/deepframeworks/blob/master/README.md)
+[2](http://deeplearning4j.org/compare-dl4j-torch7-pylearn.html)
+
 Типы
 ----
 
