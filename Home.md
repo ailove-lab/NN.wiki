@@ -27,10 +27,23 @@ comparations:
 
 ### RNN / Рекурентные
 
+
+
+Алгоритмы:
+
+* SGD - Stochastick  Gradient Descent
+* BPTT - Back Propagation Through Time
+
 * GRU
 * LSTM
 * Bidirectional
 
+### SGD
+
+
+Ссылки:
+
+* [Implementation](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/)
 * [wiki](https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BA%D1%83%D1%80%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B9%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B5%D1%82%D1%8C)
 * https://github.com/kjw0612/awesome-rnn
 * https://github.com/larspars/word-rnn
