@@ -25,8 +25,11 @@ LSTM
 Long Short Term Memory
 
 * http://colah.github.io/posts/2015-08-Understanding-LSTMs
- 
+* http://web.eecs.utk.edu/~itamar/courses/ECE-692/Bobby_paper1.pdf
+
 GRU
 ===
 Gated Recurent Units
+
+* http://web.eecs.utk.edu/~itamar/courses/ECE-692/Bobby_paper1.pdf
 
