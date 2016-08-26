@@ -10,9 +10,9 @@
 Фреймворки
 ----------
 
-* Torch
-* TensorFlow
-* Theano + Keros
+* Torch (Facebook + Twitter + NVidia - Google)
+* TensorFlow (Google)
+* Theano + Keros (MILA / Yoshua Bengio)
 
 comparations: 
 [1](https://github.com/zer0n/deepframeworks/blob/master/README.md)
@@ -37,9 +37,6 @@ comparations:
 * GRU
 * LSTM
 * Bidirectional
-
-### SGD
-
 
 Ссылки:
 
