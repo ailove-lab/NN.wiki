@@ -16,6 +16,8 @@ LSTM
 ----
 Long Short Term Memory
 
+* http://colah.github.io/posts/2015-08-Understanding-LSTMs /
+
 GRU
 ---
 Gated Recurent Units
