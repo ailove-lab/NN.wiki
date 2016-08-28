@@ -19,7 +19,6 @@ Recurent Neural Network
 * [word rnn](https://github.com/larspars/word-rnn)
 * [torch rnn](https://github.com/jcjohnson/torch-rnn)
 * [char rnn](https://github.com/karpathy/char-rnn)
-*
 
 SGD
 ===
