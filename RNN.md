@@ -29,6 +29,9 @@ BPTT
 ====
 Back Propagation Through Time
 
+* http://andrew.gibiansky.com/blog/machine-learning/recurrent-neural-networks/
+* http://www.wildml.com/2015/10/recurrent-neural-networks-tutorial-part-3-backpropagation-through-time-and-vanishing-gradients/
+
 LSTM
 ====
 Long Short Term Memory
