@@ -11,6 +11,8 @@
 ----------
 Популярныне  фреймворки
 
+* [сравнение](https://github.com/zer0n/deepframeworks)
+
 * [[Torch]] (Facebook + Twitter + NVidia - Google)
 * [[TensorFlow]] (Google)
 * [[Theano]] + Keros (MILA / Yoshua Bengio)
