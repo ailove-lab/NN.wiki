@@ -8,4 +8,6 @@ Twitter - attitude
 
 Среди параметров поиска твитера имеется  параметр attitude, в виде смайла, позволяющий фильтровать выдачу по настроению.
 
-https://dev.twitter.com/rest/public/search
+* https://dev.twitter.com/rest/public/search
+* https://api.twitter.com/1.1/search/tweets.json?q=%3A(&geocode=55.75%2C37.616667%2C10km
+
